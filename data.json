@@ -1,0 +1,38 @@
+{
+  "name": "Swathi.V",
+  "summary": "Computer Science Engineering student with hands-on experience in Machine Learning, Deep Learning basics, and Python-based model development, eager to apply AI/ML skills to real-world problems.",
+  "specialization": "I specialize in Machine Learning, Deep Learning fundamentals, Python for AI, Data Preprocessing, Model Evaluation",
+  "experience": [
+    {
+      "company": "CodeBind Technologies",
+      "period": "June 2025 - July 2025",
+      "description": "Gained hands-on experience in frontend and backend development using HTML,CSS, JavaScript, and PHP. Collaborated with a development team to build and optimize full-stack applications"
+    },
+    {
+      "company": "Big Buck Innovation",
+      "period": "Dec 02 - Dec 28",
+      "description": "Learnt about Machine Learning and Built an NLP-based Resume Finder using TF-IDF and cosine similarity to match resumes with job descriptions through a Flask backend"
+    }
+  ],
+  "education": [
+    {
+      "institute": "St Joseph's Institute of Technology",
+      "details": "Computer Science and Engineering| 8.56 CGPA"
+    },
+    {
+      "institute": "Zion Matriculation School",
+      "details": "12th  Bio-Group | 86%"
+    }
+  ],
+  "skills": [
+    "Machine Learning",
+    "Deep Learning",
+    "Data Handling",
+    "Deployment (Basic)"
+  
+  ],
+  "contact": {
+    "phone": "+91 7338773107",
+    "email": "Swathivengat3101@gmail.com"
+  }
+}
